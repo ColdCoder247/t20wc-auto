@@ -1,0 +1,18 @@
+{
+  "last_match_id": "",
+  "last_status": "",
+  "last_score": {
+    "teamA": {
+      "runs": 0,
+      "wickets": 0,
+      "overs": 0.0
+    },
+    "teamB": {
+      "runs": 0,
+      "wickets": 0,
+      "overs": 0.0
+    }
+  },
+  "last_innings": "",
+  "last_post_type": ""
+}
